@@ -1,35 +1,87 @@
-<html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
     <style>
-        section{
-            width:100%;
-            height:100%;
-            background-color:lightblue;
+        body { font-family: sans-serif; margin: 0; }
+        
+        header { background: #333; color: white; text-align: center; padding: 10px; }
+
+        section {
+            width: 100%;
+            height: 80vh; /* Altura visível */
             display: flex;
         }
-        #primeiro{
-            width:20%;
-            height:100%;
-            background-color:red;
+
+        /* Coluna 1: Hábitos */
+        #primeiro {
+            width: 25%;
+            background-color: #f4f4f4;
+            padding: 20px;
         }
-         #segundo{
-            width:60%;
-            height:100%;
-            background-color:blue;
+
+        /* Coluna 2: Conteúdo Principal */
+        #segundo {
+            width: 50%;
+            background-color: #fff;
+            padding: 20px;
+            border-left: 1px solid #ccc;
+            border-right: 1px solid #ccc;
+            overflow-y: auto;
         }
-         #terceiro{
-            width:20%;
-            height:100%;
-            background-color:black;
+
+        /* Coluna 3: Ferramentas */
+        #terceiro {
+            width: 25%;
+            background-color: #e9ecef;
+            padding: 20px;
         }
+
+        footer { background: #333; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+        h2 { color: #2c3e50; }
+        li { margin-bottom: 10px; }
     </style>
-    <body>
-    <header></header>
-    <h1>Receitas</h1>
-    <Section>
-        <div id="primeiro"></div>
-        <div id="segundo"></div>
-        <div id="terceiro"></div>
-    </Section>
-    <footer></footer>
-    </body>
+</head>
+<body>
+
+    <header>
+        <h1>Guia do Bom Estudante</h1>
+    </header>
+
+    <section>
+        <div id="primeiro">
+            <h2>🧠 Hábitos Diários</h2>
+            <ul>
+                <li>Durma 8h por noite.</li>
+                <li>Beba água regularmente.</li>
+                <li>Revise a matéria no mesmo dia.</li>
+            </ul>
+        </div>
+
+        <div id="segundo">
+            <h2>📖 Como aprender de verdade?</h2>
+            <p>Ser um bom estudante não é sobre decorar, mas sobre <strong>entender</strong>. Utilize técnicas ativas:</p>
+            <ul>
+                <li><strong>Método Feynman:</strong> Explique o conteúdo para si mesmo em voz alta como se fosse para uma criança.</li>
+                <li><strong>Pomodoro:</strong> Estude 25 minutos e descanse 5 para manter o foco.</li>
+                <li><strong>Prática Espaçada:</strong> Não estude tudo de uma vez; distribua os temas ao longo da semana.</li>
+            </ul>
+            <p><em>"A repetição é a mãe da retenção."</em></p>
+        </div>
+
+        <div id="terceiro">
+            <h2>🛠️ Ferramentas</h2>
+            <ul>
+                <li><strong>Anki:</strong> Para flashcards.</li>
+                <li><strong>Notion:</strong> Para organização.</li>
+                <li><strong>Forest:</strong> Para evitar o celular.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>Foco, Constância e Curiosidade.</p>
+    </footer>
+
+</body>
 </html>
